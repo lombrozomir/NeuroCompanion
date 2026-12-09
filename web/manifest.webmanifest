@@ -1,0 +1,9 @@
+{
+  "name": "NEUROLOCAL Companion",
+  "short_name": "NEUROLOCAL",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#E8F1FF",
+  "theme_color": "#0A1B3A",
+  "icons": []
+}

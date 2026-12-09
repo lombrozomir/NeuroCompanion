@@ -1,0 +1,69 @@
+{
+  "launcher_port": 8765,
+  "strata_terminal": "E:\\NEUROLOCAL\\Strata\\terminal",
+  "python": "D:\\Program Files\\Python311\\python.exe",
+  "cuda_path_dirs": [
+    "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.0\\bin\\x64",
+    "D:\\Program Files\\Python311\\Lib\\site-packages\\nvidia\\cu13\\bin\\x86_64"
+  ],
+  "companion": {
+    "bind_host": "0.0.0.0",
+    "opencode_url": "http://127.0.0.1:28894",
+    "opencode_password_file": "~/.config/opencode/service.json",
+    "opencode_db": "~/.local/share/opencode/opencode.db"
+  },
+  "models": [
+    {
+      "id": "qwen4-iq3",
+      "title": "Qwen4 35B Uncensored",
+      "subtitle": "AtomicChat AD-IQ3_S · lighter",
+      "badge": "LIVE READY",
+      "model_name": "qwen4-35b-a3b-uncensored-iq3_s",
+      "config": "strata-qwen4-35b-a3b-iq3_s.json",
+      "port": 8080,
+      "context": "250k",
+      "engine": "strata-q4-lite",
+      "uncensored": true,
+      "note": "Faster load, smaller RAM arena (~14.5 GiB)."
+    },
+    {
+      "id": "qwen4-q4",
+      "title": "Qwen4 35B Uncensored",
+      "subtitle": "AtomicChat AD-Q4_K_M · sharper",
+      "badge": "BETTER QUANT",
+      "model_name": "qwen4-35b-a3b-uncensored-q4_k_m",
+      "config": "strata-qwen4-35b-a3b-q4_k_m.json",
+      "port": 8080,
+      "context": "250k",
+      "engine": "strata-q4-lite",
+      "uncensored": true,
+      "note": "Smarter answers. Needs ~20 GiB free RAM for full expert arena."
+    },
+    {
+      "id": "qwen36",
+      "title": "Qwen3.6 35B",
+      "subtitle": "UD-Q6_K_XL · stock",
+      "badge": "VISION",
+      "model_name": "qwen3.6-35b-a3b-ud-q6_k_xl",
+      "config": "strata-qwen36-ud-q6_k_xl.json",
+      "port": 8080,
+      "context": "65k",
+      "engine": "strata",
+      "uncensored": false,
+      "note": "Official-style Qwen3.6 with vision path."
+    },
+    {
+      "id": "flash-next",
+      "title": "Flash-Next IQ2_XS",
+      "subtitle": "Qwen3.8 Flash-Next · GSQ-RCO",
+      "badge": "FLASH",
+      "model_name": "qwen3.8-flash-next-iq2_xs",
+      "config": "strata-iq2_xs.json",
+      "port": 8080,
+      "context": "131k",
+      "engine": "strata",
+      "uncensored": false,
+      "note": "Uses main strata.exe (not q4-lite)."
+    }
+  ]
+}

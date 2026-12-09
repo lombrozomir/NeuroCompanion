@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0A1B3A" />
+  <title>NEUROLOCAL Companion</title>
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+</head>
+<body>
+  <div id="app">
+    <header class="top">
+      <div>
+        <div class="brand">NEUROLOCAL</div>
+        <div id="subtitle" class="muted">companion</div>
+      </div>
+      <button id="btnSettings" class="ghost" type="button">Настройки</button>
+    </header>
+
+    <nav class="tabs" id="tabs">
+      <button data-tab="dash" class="active" type="button">Обзор</button>
+      <button data-tab="sessions" type="button">Чаты</button>
+      <button data-tab="models" type="button">Модели</button>
+    </nav>
+
+    <main>
+      <section id="view-dash" class="view active"></section>
+      <section id="view-sessions" class="view"></section>
+      <section id="view-models" class="view"></section>
+      <section id="view-session" class="view"></section>
+      <section id="view-settings" class="view"></section>
+    </main>
+
+    <div id="toast" hidden></div>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>

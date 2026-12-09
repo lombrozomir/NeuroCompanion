@@ -1,0 +1,17 @@
+.gradle/
+**/build/
+.idea/
+*.iml
+local.properties
+*.apk
+*.aab
+__pycache__/
+*.pyc
+.venv/
+companion_token.txt
+**/companion_token.txt
+state.json
+.DS_Store
+*.log
+.env
+secrets/

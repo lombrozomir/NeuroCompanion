@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NEUROLOCAL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/app.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="glow" aria-hidden="true"></div>
+
+  <header class="top">
+    <div class="brand-wrap">
+      <p class="eyebrow">local control</p>
+      <h1 class="brand">NEUROLOCAL</h1>
+      <p class="tag">запуск · стоп · адреса моделей Strata</p>
+    </div>
+    <div class="sys" id="sys">
+      <div class="sys-item"><span>RAM free</span><strong id="ram">—</strong></div>
+      <div class="sys-item"><span>VRAM</span><strong id="vram">—</strong></div>
+      <div class="sys-item"><span>active</span><strong id="active">none</strong></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="toolbar">
+      <button type="button" class="btn ghost" id="refreshBtn">обновить</button>
+      <button type="button" class="btn danger" id="stopAllBtn">остановить всё</button>
+      <p class="hint" id="hint">Один порт 8080 — одновременно одна модель.</p>
+    </section>
+
+    <section class="grid" id="grid" aria-live="polite"></section>
+  </main>
+
+  <footer class="foot">
+    <span>панель</span>
+    <a href="http://127.0.0.1:8765/" id="panelLink">127.0.0.1:8765</a>
+    <span class="dot"></span>
+    <span id="clock"></span>
+  </footer>
+
+  <div class="toast" id="toast" hidden></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
